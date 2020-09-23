@@ -1,0 +1,1 @@
+&copy; [AIST TextAlive Project](https://developer.textalive.jp) 2020
